@@ -126,3 +126,6 @@ missed 키워드(TCP 3-way handshake, TLS, HTTP 요청/응답) 기반 추천 결
 
 - 추천 조회 시 외부 API 호출 없이 DB 벡터 검색만으로 응답 가능
 - 피드백과 추천 문제를 별도 API로 분리해 새로고침, 필터링 등 기능 확장에 유연한 구조 확보
+
+## 참고
+- [Gemini Embedding API Docs](https://ai.google.dev/gemini-api/docs/embeddings?hl=ko#generate-embeddings)
